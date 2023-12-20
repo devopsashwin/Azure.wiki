@@ -1,5 +1,5 @@
 # Introduction : The cloud is someone else's computer
-Special - **The ability to rent computing resource - on demand **
+**The ability to rent computing resource - on demand **
 
 ## Computing Resources:
 * Windows and Linux servers
