@@ -1,0 +1,1 @@
+https://github.com/devopsashwin/Azure/wiki/_new
